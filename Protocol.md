@@ -2,6 +2,25 @@
 
 **Bitcloud** is a new protocol based on the ideas of *Bittorrent*, *Bitcoin*, *Mastercoin* and *Datacoin* that is meant to change human way of interchange information forever.
 
-Clients adhering to this protocol will be able to:
+Users adhering to this protocol will be able to:
 
 * Upload any file to the Bitcloud net and make it available to anyone.
+* Download and stream the content.
+* Select moderation.
+* Earn money from advertising, or disable advertising.
+
+
+Nodes adhering to this protocol will be able to:
+
+* Generate and earn money in relation to the bandwidth they share.
+* Select what content they cache and serve by selecting moderators.
+
+Moderators adhering to this protocol will be able to:
+
+* Approve user content.
+* Categorize content.
+* Approve nodes.
+
+Any person can become a User, a Node and a Moderator at any time. In addition to the this, there will be Client Applications, which serves as an interface to the general protocol named Bitcloud.
+We are presenting Wetube as the primary interface for our first version, but programmers can make any kind of interface, providing that they follow the rules described in this protocol.
+
