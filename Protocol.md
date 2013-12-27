@@ -55,19 +55,19 @@ In addition, there will be a *Node Pool*. This pool is regenerated every 10 minu
    shutdown-date))
 ```
 
-**max-download-speed** and **max-upload-speed** are the variables that defines how much the owner of the node wants to share, expressed in Mb/s.
+**max-download-speed** and **max-upload-speed** are the variables that define how much the owner of the node wants to share, expressed in Mb/s.
 
 **max-space** is in Mb and it is the maximum size to allocate for the files cache. When the space occupied by the cache pass this variable, the least requested files are deleted.
 
-**signature** refers to the public key of the node, used to sign transactions in the *Proof of Stake* routines.
+**signature** refers to the public key of the node, used to sign transactions in the *Proof of Stake (POS)* routines.
 
-**accepted-coins** is a list of accepted coins for exchange. For example `'(BTC LTC)`. If a node accept BTC, it must run *bitcoind* daemon.
+**accepted-coins** is a list of accepted coins for exchange. For example `'(BTC LTC)`. If a node accept BTC, it must run the *bitcoind* daemon.
 
 **moderators** is a list of normal moderators for which the content is accepted to be cached. The content cached can vary, so a node can automatically select the content to be cached in function of the number of requests. If this variable is NIL, the node becomes unmoderated and caches everything that goes through.
 
-**preferential-moderators** is a list of moderators whose content is always going to be cached entirely. This is useful for moderators that also use a node.
+**preferential-moderators** is a list of moderators whose content is always going to be cached entirely. This is useful for moderators that also own nodes.
 
-**cloud-moderators** a list of moderators for cloud personal storage. These moderators put a price for content storage. This content is guarantied to be stored until 1 year has passed since the user paid, or until the user deletes it or the moderator shuts down the user account.
+**cloud-moderators** a list of moderators for cloud personal storage. These moderators put a price for content storage. This content is guarantied to be stored until 1 year has passed since the user paid, or until the user deletes it or the moderator stops supporting the user.
 
 *Note*: the sum of the space required by the moderators in **cloud-moderators** and **preferential-moderators** should be less than **max-space**. *bitcloud* daemon should log a warning if that happens, and POS policies could ban the node.
 
@@ -78,3 +78,18 @@ In addition, there will be a *Node Pool*. This pool is regenerated every 10 minu
 
 ## Moderators
 
+Moderators are crucial to the well-working of the Bitcloud. Their main tasks are:
+
+* Approve user content. The user select a list of moderators to which s/he wants to adhere, the moderator receives the request, and decides if the user meets his/her requirements.
+* Categorize. A moderator properly corrects tagging of the content s/he receives from the user.
+* Advertising. Advertisers select which moderators they want to adhere, and ads are only shown in the content approved by that moderator. Moderators are paid for this, and they put the price. A part of this price goes to the publisher.
+
+
+```
+(defclass moderator (worker)
+  (contents
+   trusted-users
+   supermoderators
+   advertisers
+   tags))
+```
