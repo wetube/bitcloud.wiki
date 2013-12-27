@@ -57,7 +57,7 @@ In addition, there will be a *Node Pool*. This pool is regenerated every 10 minu
 
 **max-download-speed** and **max-upload-speed** are the variables that defines how much the owner of the node wants to share, expressed in Mb/s.
 
-**max-space** if in Mb and it is the maximum size to allocate for the files cache.
+**max-space** is in Mb and it is the maximum size to allocate for the files cache. When the space occupied by the cache pass this variable, the least requested files are deleted.
 
 **signature** refers to the public key of the node, used to sign transactions in the *Proof of Stake* routines.
 
@@ -68,6 +68,8 @@ In addition, there will be a *Node Pool*. This pool is regenerated every 10 minu
 **preferential-moderators** is a list of moderators whose content is always going to be cached entirely. This is useful for moderators that also use a node.
 
 **cloud-moderators** a list of moderators for cloud personal storage. These moderators put a price for content storage. This content is guarantied to be stored until 1 year has passed since the user paid, or until the user deletes it or the moderator shuts down the user account.
+
+*Note*: the sum of the space required by the moderators in **cloud-moderators** and **preferential-moderators** should be less than **max-space**. *bitcloud* daemon should log a warning if that happens, and POS policies could ban the node.
 
 **protected?** whether the node IP is protected, and the content in the local cache is encrypted with the private key of the node. But this has some downsides, the most important is that data is routed throughout many nodes, adding costs in bandwidth and latency.
 
