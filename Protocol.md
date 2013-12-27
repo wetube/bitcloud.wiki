@@ -45,28 +45,31 @@ In addition, there will be a *Node Pool*. This pool is regenerated every 10 minu
 (defclass node (worker)
   (max-download-speed
    max-upload-speed
+   max-space
    signature
    accepted-coins
    moderators
    preferential-moderators
    cloud-moderators
    protected?
-   expiration-date))
+   shutdown-date))
 ```
 
 **max-download-speed** and **max-upload-speed** are the variables that defines how much the owner of the node wants to share, expressed in Mb/s.
 
+**max-space** if in Mb and it is the maximum size to allocate for the files cache.
+
 **signature** refers to the public key of the node, used to sign transactions in the *Proof of Stake* routines.
 
-**accepted-coins** is a list of accepted coins for exchange. For example `'(BTC LTC)`.
+**accepted-coins** is a list of accepted coins for exchange. For example `'(BTC LTC)`. If a node accept BTC, it must run *bitcoind* daemon.
 
-**moderators** is a list of normal moderators for which the content is accepted to be cached. The content cached can vary, so a node can automatically select the content to be cached in function of the number of requests.
+**moderators** is a list of normal moderators for which the content is accepted to be cached. The content cached can vary, so a node can automatically select the content to be cached in function of the number of requests. If this variable is NIL, the node becomes unmoderated and caches everything that goes through.
 
 **preferential-moderators** is a list of moderators whose content is always going to be cached entirely. This is useful for moderators that also use a node.
 
-**cloud-moderators** a list of moderators for cloud personal storage. These moderators put a price for content storage.
+**cloud-moderators** a list of moderators for cloud personal storage. These moderators put a price for content storage. This content is guarantied to be stored until 1 year has passed since the user paid, or until the user deletes it or the moderator shuts down the user account.
 
-**protected?** the node IP is protected, but this has some downsides, the most important is that data is routed throughout many nodes, adding costs in bandwidth and latency.
+**protected?** whether the node IP is protected, and the content in the local cache is encrypted with the private key of the node. But this has some downsides, the most important is that data is routed throughout many nodes, adding costs in bandwidth and latency.
 
 **shutdown-date** when is the node going to be shut down automatically. Useful for protected nodes that serve delicate content.
 
