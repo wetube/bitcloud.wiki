@@ -49,6 +49,7 @@ In addition, there will be a *Node Pool*. This pool is regenerated every 10 minu
    accepted-coins
    moderators
    preferential-moderators
+   cloud-moderators
    protected?
    expiration-date))
 ```
