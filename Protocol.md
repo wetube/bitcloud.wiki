@@ -91,5 +91,8 @@ Moderators are crucial to the well-working of the Bitcloud. Their main tasks are
    trusted-users
    supermoderators
    advertisers
+   ads-price
+   ads-share-to-users
    tags))
 ```
+
