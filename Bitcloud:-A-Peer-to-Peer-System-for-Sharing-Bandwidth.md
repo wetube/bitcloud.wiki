@@ -40,6 +40,14 @@ Although nodes will not know what kind of data is stored on their local server, 
 
 In addition to the option to have moderators pick what can be stored on their servers, nodes will also be able to choose to host unmoderated content. There are both advantages and disadvantages to this option. The data will be routed through many different nodes before it gets to the end-user, so cloud storage will more expensive. On the other hand, the unmoderated network will allow people to host and share content that will not be traced back to the uploader or the node. The data will be sent through a variety of different nodes in a similar many in which the Tor network works.
 
+## Bitcloud is a Decentralized Application
+
+If you're unfamiliar with decentralized applications or distributed autonomous corporations, then you may want to look into the explanations offered by the [Mastercoin Foundation](https://github.com/DavidJohnstonCEO/DecentralizedApplications/blob/master/README.md) and [Invictus Innovations](http://letstalkbitcoin.com/bitcoin-and-the-three-laws-of-robotics/#.UjjO0mTFT7v).
+
+### Providing a Service
+
+The Bitcloud protocol is a decentralized application that provides the service of cloud storage. Users will interact with this service in a variety of different ways, but the main idea behind the protocol is that people will be able to store data in the cloud in a way that limits censorship, surveillance, and centralization. Moderators and nodes are providing a service for their users, and they need to be paid to cover their costs. Mediacoins are the currency of the Bitcloud protocol, much like bitcoins are the currency of the Bitcoin protocol. You need bitcoins to use the Bitcoin payment system, and you need mediacoins to use Bitcloud in certain ways. For example, someone who wants to advertise on a public video that is streamed from a Bitcloud node will have to pay for that advertisement in mediacoins. Another example would be someone who wants to pay for personal cloud storage on the Bitcloud network.
+
 # Future Applications on Top of the Bitcloud Protocol
 ## WeTube
 
