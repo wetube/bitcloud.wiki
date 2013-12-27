@@ -26,3 +26,7 @@ Any person can become a User, a Node and a Moderator at any time. In addition to
 We are presenting Wetube as the primary interface for our first version, but programmers can make any kind of interface, providing that they follow the rules described in this protocol.
 
 # General structure
+
+Nodes are the primordial base for the Bitcloud network, and most of the work is done there.
+Nodes run the program *bitcloud*. This program maintains a cache of files served and provides the necessary bandwidth for the *Client Applications* to work.
+Nodes also do the important work of providing [Proof of Work](https://github.com/wetube/bitcloud/wiki/Proof-of-Bandwidth) so the  cloud runs consistently and everyone generates the money they only deserve.
