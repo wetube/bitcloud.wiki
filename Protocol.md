@@ -43,15 +43,32 @@ In addition, there will be a *Node Pool*. This pool is regenerated every 10 minu
 
 ```
 (defclass node (worker)
-      (max-download-speed
-	  max-upload-speed
-	  signature
-	  accepted-coins
-	  moderators
-	  preferenced-moderators
-	  (unmoderated? nil)
-	  expiration-date))
+  (max-download-speed
+   max-upload-speed
+   signature
+   accepted-coins
+   moderators
+   preferential-moderators
+   protected?
+   expiration-date))
 ```
+
+**max-download-speed** and **max-upload-speed** are the variables that defines how much the owner of the node wants to share, expressed in Mb/s.
+
+**signature** refers to the public key of the node, used to sign transactions in the *Proof of Stake* routines.
+
+**accepted-coins** is a list of accepted coins for exchange. For example `'(BTC LTC)`.
+
+**moderators** is a list of normal moderators for which the content is accepted to be cached. The content cached can vary, so a node can automatically select the content to be cached in function of the number of requests.
+
+**preferential-moderators** is a list of moderators whose content is always going to be cached entirely. This is useful for moderators that also use a node.
+
+**cloud-moderators** a list of moderators for cloud personal storage. These moderators put a price for content storage.
+
+**protected?** the node IP is protected, but this has some downsides, the most important is that data is routed throughout many nodes, adding costs in bandwidth and latency.
+
+**shutdown-date** when is the node going to be shut down automatically. Useful for protected nodes that serve delicate content.
+
 
 ## Moderators
 
