@@ -4,24 +4,50 @@ One of the most important aspects of the Internet is that it allows people to co
 
 ## Examples of Centralized Cloud Computing Services
 ### YouTube/Soundcloud
-When videos first started to be shared by various users on the Internet, they were done so in a decentralized manner. One user would send a video file directly to a friend or colleague, or they would host the video on their own website to be streamed to anyone who was sent a link.
+When videos and audio files first started to be shared by various users on the Internet, they were done so in a decentralized manner. One user would send a media file directly to a friend or colleague, or they would host the file on their own website to be streamed to anyone who was sent a link. Nowadays, most people share media files by posting them on a centralized hub of servers, usually YouTube or Soundcloud. The main problem with centralizing all of our media in a handful of companies is that they have ultimate control over the files on their websites. They can choose to delete any content when they deem it to be appropriate, or they can be forced to remove content by their local government. Centralized proprietary services also tend to take advantage of their place in the marketplace when it comes to creating large profit margins. Although YouTube does not see the same kind of profit margin that was seen by traditional television companies when it comes to placing advertisements on videos uploaded to their website, the reality is that they still take in far too much of a profit and leave the scraps for YouTube artists.
 
-### Dropbox/Google Drive
+### Dropbox/Google Drive/Mega
+
+Most people think of Dropbox when they think about personal cloud storage. One of the main problems with storing all of your data with one company, such as Dropbox, is that they are a prime target for surveillance programs run by the NSA and other intelligence agencies around the world. In fact, we already know that the [NSA is hopeing to target Dropbox](http://www.policymic.com/articles/47231/prism-the-8-tech-companies-who-gave-your-data-to-the-government-have-this-to-say-about-the-scandal) in the near future. Any centralized personal cloud storage company is also likely to offer less competitive pricing because of a lack of intense competition in the marketplace.
 
 ### Amazon Web Services/HostGator
 
+If you are hosting a website on another company's centralized servers, then the user accounts on your web platform can be subject to unauthorized surveillance. A lack of competition in this market also exists because it is difficult for anyone in the world to decide that they want to start a web hosting company.
+
 ### Gmail/Whatsapp
+
+Although centralized, cloud-based messaging platforms may be something that is better replaced by Bitmessage or another proof of work based blockchain, the reality is that these centralized servers could also be replaced by Bitcloud. It is not yet known which solution will turn out to be the best option for users when it comes to privacy and security.
 
 ### Ustream/Justin.tv
 
+Centralized streaming services are another cloud platform that are subject to censorship. If the hosting company or local government does not like your content, they can easily shut it down.
+
 # How it Works
 
-# Bitcloud is a Decentralized Application for Cloud Storage
+This will be a rather brief explanation of the inner workings of the Bitcloud protocol. For more technical details, you can take a look at the [Bitcloud Protocol Wiki](https://github.com/wetube/bitcloud/wiki/Protocol).
+
+## The Bitcloud Protocol
+
+### Proof of Bandwidth
+
+Bitcloud works on a proof of stake variation known as proof of bandwidth. The nodes in this system are similar to the miners in the Bitcoin protocol in that they confirm everything on the blockchain every ten minutes. Instead of using a proof of work system where miners are looking for the solution to a complex mathematical equation, the nodes in Bitcloud are rewarded based on their share of the total amount of bandwidth used in the Bitcloud network. Each block reward is distributed among the nodes based on their share of the overall amount of bandwidth needed by the Bitcloud users.
+
+### Moderators
+
+Although nodes will not know what kind of data is stored on their local server, they will be able to subscribe to moderators who can filter out any unwanted content. Moderators can basically censor certain types of content from being stored on a nodes computer. The difference between this and the current system of centralized cloud services is that there will likely be an endless number of moderators who have different types of restrictions when it comes to the type of data that can be stored on their nodes' servers. Perhaps some moderators will specialize in only allowing people to upload news videos, while other moderators will allow people to upload almost anything as long as it is encrypted and not shared with many other people. This is a way for the nodes to remain neutral and follow the laws of their own countries.
+
+#### Unmoderated
+
+In addition to the option to have moderators pick what can be stored on their servers, nodes will also be able to choose to host unmoderated content. There are both advantages and disadvantages to this option. The data will be routed through many different nodes before it gets to the end-user, so cloud storage will more expensive. On the other hand, the unmoderated network will allow people to host and share content that will not be traced back to the uploader or the node. The data will be sent through a variety of different nodes in a similar many in which the Tor network works.
 
 # Future Applications on Top of the Bitcloud Protocol
 ## WeTube
 
+WeTube was the basis for the creation of the proof of bandwidth idea. WeTube can act as a replacement for YouTube, Netflix, Hulu, Soundcloud, and other audio and video streaming systems. The decentralized nature of WeTube will allow users to share content with the world without having to worry about censorship or privacy concerns.
+
 ## Decentralized Personal Cloud Storage
+
+Another app that can be built on top of Bitcloud would deal with personal cloud storage. Using an unmoderated form of cloud storage 
 
 ## Decentralized Web Hosting
 
