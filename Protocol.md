@@ -20,7 +20,9 @@ Moderators adhering to this protocol will be able to:
 * Approve user content.
 * Categorize content.
 * Approve nodes.
+* Earn money throughout advertising.
 
-Any person can become a User, a Node and a Moderator at any time. In addition to the this, there will be Client Applications, which serves as an interface to the general protocol named Bitcloud.
+Any person can become a User, a Node and a Moderator at any time. In addition to  this, there will be Client Applications, which serve as an interface to the general protocol named Bitcloud.
 We are presenting Wetube as the primary interface for our first version, but programmers can make any kind of interface, providing that they follow the rules described in this protocol.
 
+# General structure
