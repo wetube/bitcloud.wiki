@@ -41,8 +41,9 @@ The blockchain is the chained collection of all blocks generated since the born 
 
 In addition, there will be a *Node Pool*. This pool is regenerated every 10 minutes after a new block is generated and contains the state of all nodes. When regenerated, all nodes apply the rules under the section **Proof of Stake** to it, to ensure that every node meets the rules and no one tries to take advantages over the rest.
 
-   (defclass node (worker)
-	 (max-download-speed
+```
+(defclass node (worker)
+      (max-download-speed
 	  max-upload-speed
 	  signature
 	  accepted-coins
@@ -50,6 +51,7 @@ In addition, there will be a *Node Pool*. This pool is regenerated every 10 minu
 	  preferenced-moderators
 	  (unmoderated? nil)
 	  expiration-date))
+```
 
 ## Moderators
 
