@@ -1,6 +1,6 @@
 # Introduction
 
-**Bitcloud** is a new protocol based on the ideas of *Bittorrent*, *Bitcoin*, *Mastercoin* and *Datacoin* that is meant to change human way of interchange information forever.
+**Bitcloud** is a new protocol based on the ideas of *Bittorrent*, *Bitcoin*, *Mastercoin* and *Datacoin* that is meant to change forever the human way of interchanging information.
 
 Users adhering to this protocol will be able to:
 
@@ -8,7 +8,6 @@ Users adhering to this protocol will be able to:
 * Download and stream the content.
 * Select moderation.
 * Earn money from advertising, or disable advertising.
-
 
 Nodes adhering to this protocol will be able to:
 
@@ -51,6 +50,7 @@ In addition, there will be a *Node Pool*. This pool is regenerated every 10 minu
    moderators
    preferential-moderators
    cloud-moderators
+   content-waiting-for-approval
    protected?
    shutdown-date))
 ```
@@ -70,6 +70,11 @@ In addition, there will be a *Node Pool*. This pool is regenerated every 10 minu
 **cloud-moderators** a list of moderators for cloud personal storage. These moderators put a price for content storage. This content is guarantied to be stored until 1 year has passed since the user paid, or until the user deletes it or the moderator stops supporting the user.
 
 *Note*: the sum of the space required by the moderators in **cloud-moderators** and **preferential-moderators** should be less than **max-space**. *bitcloud* daemon should log a warning if that happens, and POS policies could ban the node.
+
+**content-waiting-for-approval** a list of contents uploaded from the users that are waiting for the approval of the moderators adhered to this node.
+
+**approval-timeout** how much time this node is going to wait for the approval on any moderator adhered to this node. Passed that time the awaiting content is deleted from the cache. Minimum time allowed is 12 hours. Defaults to 48.
+
 
 **protected?** whether the node IP is protected, and the content in the local cache is encrypted with the private key of the node. But this has some downsides, the most important is that data is routed throughout many nodes, adding costs in bandwidth and latency.
 
@@ -96,3 +101,139 @@ Moderators are crucial to the well-working of the Bitcloud. Their main tasks are
    tags))
 ```
 
+
+# The Bitcloud Cryptography Law (BCL)
+
+The Cryptography Law, also called *Proof of Stake* in more simple projects, is the law of Bitcloud - what governs it - providing the rules in the form of algorithms executed by the nodes and clients in real time.
+
+Each rule must be applied for every node or client in the net. Appliance to every rule is rewarded in the way described in the rule. Non-compliance results in penalization.
+
+This fine equilibrium ensures that every node does the work correctly and there are no abuses.
+
+Like in the real world, here there are laws, judges and rule enforcers. The main difference is that here all nodes and clients are the judges and the rule enforcers, so the law coming in the form of computer algorithms is applied by the consensus of the entire Bitcloud net.
+
+We have named every rule with an easy to remember name, so workers of the system can refer to them when talking to other workers and non technical people.
+
+## Law appliance
+
+Basically, the law is applied by judging (checking) that every node and client is doing the work as it should, so, when asked, it should answer with the truth of what is asked. If it is found that the node or client is lying, it is penalized or its IP banned, and its transactions rejected are not included in the blockchain.
+
+Laws are written in the source code in the form of *generics* and the corresponding *methods*. A *method* is a specific application of a *generic*. For example, for the *generic* of the Law of Bandwidth there are going to be several *methods* for judging nodes, users and moderators.
+
+```
+(defgeneric judge-bandwidth (worker))
+(defmethod judge-bandwidth ((node NODE)))
+(defmethod judge-bandwidth ((moderator MODERATOR)))
+(defmethod judge-bandwidth ((user USER)))
+```
+
+The return of those functions is always a verdict, in the form of lambda expression, so it is easy to parse from scripts:
+
+```
+(verdict t :reward 0.2345)
+(verdict nil :penalization 1.3 :ban 6)
+```
+
+The first var is **t** or **nil** indicating if the verdict is favorable or not. The rest indicates the properties of the verdict, to be applied by the **enforce** *generic*:
+
+```
+(defgeneric enforce (worker verdict))
+(defmethod enforce ((node NODE) verdict))
+....
+```
+
+The purpose of it is to certificate (sign) the verdict and write it in the Blockchain and/or in the Node Pool State when appropriate. When there is general consensus (for example, 80% or more of the workers agree with the verdict), the current Block is frozen and added to the Blockchain, and the Node Pool State is regenerated using relevant parts of the old data for the new start.
+
+## The laws
+
+### Time Law
+
+* All nodes must be in sync of time with the official world time at GMT with a maximum variation of 10 seconds. Clients are not forced.
+
+`(defgeneric judge-time (worker))`
+
+* Check is made sending a request to the other node and comparing to the actual date in the moment of sending the request. 
+
+`(defun request-time (node))`
+
+Function returns `(get-universal-time)` of the other node.
+
+* No reward for appliance.
+
+`(verdict t)`
+
+* Penalization of 1 MAC (X) for every 10 seconds out of sync on each block generation. Ban for Y periods if it is 30s or more or the node hasn't got enough money to pay penalization. All operations of the node for the current block are rejected (Z) only if time variation is bigger than 30s.
+
+`(verdict nil :penalization X :ban Y :reject Z)`
+
+Y is 1 for one time ban. Y is 6 if the node persists. Y is 144 if it persists even more. Y (1,6,144)
+
+### Timestamps Law
+
+* All nodes must write the correct dates in all connections and associated transactions.
+
+`(defgeneric judge-timestamps (node connection))`
+
+* Check is made looking at the states written by the node in the pool. All dates must be correctly dated within the period of the block being analyzed.
+
+* No rewards for appliance.
+
+`(verdict t)`
+
+* Immediate penalization of 1 MAC and ban for Y (6, 144, 288). Reject all transactions.
+
+`(verdict nil :penalization 1 :ban Y :reject 'all)`
+
+### Lag law
+
+* All workers must answer in less than X seconds to any query or **sync** function.
+
+* No rewards for appliance.
+
+`(verdict t)`
+
+* Ban X(1,2,6,144) if slow or saturated connections.
+
+`(verdict nil :ban X)`
+
+### Bandwidth Law
+
+`(defgeneric judge-bandwidth (worker))`
+
+#### Bandwidth check
+
+#### Short Circuit check
+
+#### Abuse Bandwidth check
+
+
+### Service law
+
+* Workers must answer to queries.
+
+### Dispersion law
+
+* Ensure randomness when selecting nodes.
+
+### Storage law
+
+### Advertising law
+
+### Enforcement law
+
+### Money law
+
+
+
+
+# In the interface
+
+### logs examples
+* This moderators offer you X mediacoins by inserting an ad into your content.
+
+* You have been accused of denying storage for the moderator X. Verdict is: banned for 1 period and penalized with 1 MAC.
+
+
+# Future as social distributed DA
+
+With not so much modifications, this DA could also provide social content with characteristics competing to those of centralized privated sites like Facebook and Twitter.
