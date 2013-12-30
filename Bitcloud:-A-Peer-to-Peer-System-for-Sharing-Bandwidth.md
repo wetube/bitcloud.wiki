@@ -44,9 +44,13 @@ In addition to the option to have moderators pick what can be stored on their se
 
 If you're unfamiliar with decentralized applications or distributed autonomous corporations, then you may want to look into the explanations offered by the [Mastercoin Foundation](https://github.com/DavidJohnstonCEO/DecentralizedApplications/blob/master/README.md) and [Invictus Innovations](http://letstalkbitcoin.com/bitcoin-and-the-three-laws-of-robotics/#.UjjO0mTFT7v).
 
-### Providing a Service
+### Providing a Service and Getting Paid
 
 The Bitcloud protocol is a decentralized application that provides the service of cloud storage. Users will interact with this service in a variety of different ways, but the main idea behind the protocol is that people will be able to store data in the cloud in a way that limits censorship, surveillance, and centralization. Moderators and nodes are providing a service for their users, and they need to be paid to cover their costs. Mediacoins are the currency of the Bitcloud protocol, much like bitcoins are the currency of the Bitcoin protocol. You need bitcoins to use the Bitcoin payment system, and you need mediacoins to use Bitcloud in certain ways. For example, someone who wants to advertise on a public video that is streamed from a Bitcloud node will have to pay for that advertisement in mediacoins. Another example would be someone who wants to pay for personal cloud storage on the Bitcloud network.
+
+### Opportunities for Investors
+
+In a way, mediacoins can be viewed almost as stock in Bitcloud. Investors who purchase mediacoins in the early stages of development will notice that they get a return on their initial investment once more users begin to use the network. Mediacoins will become more valuable as more people use the Bitcloud network because the number of mediacoins needed to pay for certain services on the Bitcloud network will increase as more people are bidding for those services.
 
 # Future Applications on Top of the Bitcloud Protocol
 ## WeTube
