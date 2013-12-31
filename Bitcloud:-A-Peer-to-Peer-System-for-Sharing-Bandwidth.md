@@ -40,7 +40,7 @@ Although nodes will not know what kind of data is stored on their local server, 
 
 In addition to the option to have moderators pick what can be stored on their servers, nodes will also be able to choose to host unmoderated content. There are both advantages and disadvantages to this option. The data will be routed through many different nodes before it gets to the end-user, so cloud storage will more expensive. On the other hand, the unmoderated network will allow people to host and share content that will not be traced back to the uploader or the node. The data will be sent through a variety of different nodes in a similar many in which the Tor network works.
 
-## Bitcloud is a Decentralized Application
+## Bitcloud is a Distributed Autonomous Corporation
 
 If you're unfamiliar with decentralized applications or distributed autonomous corporations, then you may want to look into the explanations offered by the [Mastercoin Foundation](https://github.com/DavidJohnstonCEO/DecentralizedApplications/blob/master/README.md) and [Invictus Innovations](http://letstalkbitcoin.com/bitcoin-and-the-three-laws-of-robotics/#.UjjO0mTFT7v).
 
