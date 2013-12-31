@@ -8,11 +8,11 @@ When videos and audio files first started to be shared by various users on the I
 
 ### Dropbox/Google Drive/Mega
 
-Most people think of Dropbox when they think about personal cloud storage. One of the main problems with storing all of your data with one company, such as Dropbox, is that they are a prime target for surveillance programs run by the NSA and other intelligence agencies around the world. In fact, we already know that the [NSA is hopeing to target Dropbox](http://www.policymic.com/articles/47231/prism-the-8-tech-companies-who-gave-your-data-to-the-government-have-this-to-say-about-the-scandal) in the near future. Any centralized personal cloud storage company is also likely to offer less competitive pricing because of a lack of intense competition in the marketplace.
+Most people think of Dropbox when they think about personal cloud storage. One of the main problems with storing all of your data with one company, such as Dropbox, is that they are a prime target for surveillance programs run by the NSA and other intelligence agencies around the world. In fact, we already know that the [NSA is hoping to target Dropbox](http://www.policymic.com/articles/47231/prism-the-8-tech-companies-who-gave-your-data-to-the-government-have-this-to-say-about-the-scandal) in the near future. Any centralized personal cloud storage company is also likely to offer less competitive pricing because of a lack of intense competition in the marketplace.
 
 ### Amazon Web Services/HostGator
 
-If you are hosting a website on another company's centralized servers, then the user accounts on your web platform can be subject to unauthorized surveillance. A lack of competition in this market also exists because it is difficult for anyone in the world to decide that they want to start a web hosting company.
+If you are hosting a website on another company's centralized servers, then the user accounts on your web platform can be subject to unauthorized surveillance. A lack of competition in this market also exists because it is difficult for anyone in the world to decide that they want to start a web hosting company. A centralized host can also decide to shut down your website and delete everything on the spot or be forced to do so by their local government. This is what happened in the case of MegaUpload where everyone's files hosted on the web servers were deleted, even if they had nothing to do with Internet piracy.
 
 ### Gmail/Whatsapp
 
@@ -46,23 +46,28 @@ If you're unfamiliar with decentralized applications or distributed autonomous c
 
 ### Providing a Service and Getting Paid
 
-The Bitcloud protocol is a decentralized application that provides the service of cloud storage. Users will interact with this service in a variety of different ways, but the main idea behind the protocol is that people will be able to store data in the cloud in a way that limits censorship, surveillance, and centralization. Moderators and nodes are providing a service for their users, and they need to be paid to cover their costs. Mediacoins are the currency of the Bitcloud protocol, much like bitcoins are the currency of the Bitcoin protocol. You need bitcoins to use the Bitcoin payment system, and you need mediacoins to use Bitcloud in certain ways. For example, someone who wants to advertise on a public video that is streamed from a Bitcloud node will have to pay for that advertisement in mediacoins. Another example would be someone who wants to pay for personal cloud storage on the Bitcloud network.
+The Bitcloud protocol is a decentralized application that provides the service of cloud storage. Users will interact with this service in a variety of different ways, but the main idea behind the protocol is that people will be able to store data in the cloud in a way that limits censorship, surveillance, and centralization. Moderators and nodes are providing a service to their users, and they need to be paid to cover their costs. Mediacoins are the currency of the Bitcloud protocol, much like bitcoins are the currency of the Bitcoin protocol. You need bitcoins to use the Bitcoin payment system, and you need mediacoins to use Bitcloud in certain ways. For example, someone who wants to advertise on a public video that is streamed from a Bitcloud node will have to pay for that advertisement in mediacoins. Another example would be someone who wants to pay for personal cloud storage on the Bitcloud network.
 
 ### Opportunities for Investors
 
-In a way, mediacoins can be viewed almost as stock in Bitcloud. Investors who purchase mediacoins in the early stages of development will notice that they get a return on their initial investment once more users begin to use the network. Mediacoins will become more valuable as more people use the Bitcloud network because the number of mediacoins needed to pay for certain services on the Bitcloud network will increase as more people are bidding for those services.
+In a way, mediacoins can be viewed almost as stock in Bitcloud. Investors who purchase mediacoins in the early stages of development will notice that they get a return on their initial investment once more users begin to use the network. Mediacoins will become more valuable as more people use the Bitcloud network because the number of mediacoins needed to pay for certain services on the Bitcloud network will increase as more people are bidding for those services. This setup also encourage growth of the Bitcloud network because early adopters will want to tell everyone about the Bitcloud platform due to the fact that they basically hold stock in the distributed autonomous corporation.
 
 # Future Applications on Top of the Bitcloud Protocol
 ## WeTube
 
-WeTube was the basis for the creation of the proof of bandwidth idea. WeTube can act as a replacement for YouTube, Netflix, Hulu, Soundcloud, and other audio and video streaming systems. The decentralized nature of WeTube will allow users to share content with the world without having to worry about censorship or privacy concerns.
+WeTube was the basis for the creation of the proof of bandwidth idea. WeTube can act as a replacement for YouTube, Netflix, Hulu, Soundcloud, and other audio and video streaming systems. The decentralized nature of WeTube will allow users to share content with the world without having to worry about censorship or privacy concerns. In addition to the ability for nodes and moderators to get paid through this DAC, artists can also get paid by opting to get a cut of the advertising revenue that is generated on their content. They can also opt to have their content remain ad-free while it is being hosted by the nodes, but there may be a fee for this service.
 
 ## Decentralized Personal Cloud Storage
 
-Another app that can be built on top of Bitcloud would deal with personal cloud storage. Using an unmoderated form of cloud storage 
+Another app that can be built on top of Bitcloud would deal with personal cloud storage. Using an unmoderated form of cloud storage would be possible through relayed, Tor-based connections. This means the user would mean the user wouldn't know where their files were stored and the nodes wouldn't know who sent them the files. The files would also be encrypted, so the nodes won't know what they are storing either. There could also be moderated forms of cloud storage where different types of files are allowed to be stored at different rates.
 
 ## Decentralized Web Hosting
 
+In a form of decentralized web hosting based on the Bitcloud protocol, it would be impossible for a web server to be shut down because it would be distributed to many different nodes across the world. Hidden services for Tor and i2p could also be hosted on Bitcloud.
+
 ## More
 
+There are probably many other applications for Bitcloud that we haven't thought about yet. If you have any ideas, don't hesitate to contact us. Our contact information can be found below.
+
 # Contact Information
+
