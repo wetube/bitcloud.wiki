@@ -67,7 +67,7 @@ In a form of decentralized web hosting based on the Bitcloud protocol, it would 
 
 ## More
 
-There are probably many other applications for Bitcloud that we haven't thought about yet. If you have any ideas, don't hesitate to contact us. Our contact information can be found below.
+There are probably many other applications for Bitcloud that we haven't thought about yet. If you have any ideas, don't hesitate to contact us.
 
 # Contact Information
 
