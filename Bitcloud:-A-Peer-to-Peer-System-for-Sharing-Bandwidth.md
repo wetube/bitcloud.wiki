@@ -71,3 +71,4 @@ There are probably many other applications for Bitcloud that we haven't thought 
 
 # Contact Information
 
+If you'd like to talk to us or ask us questions, you can find us in #wetube on freenode IRC. There will usually be someone in there willing to talk to you.
