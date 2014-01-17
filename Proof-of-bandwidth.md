@@ -19,5 +19,7 @@ A problem is that if a node is under any sizeable load such as serving on averag
 
 However, every node that is doing verification transfers from that node, and all the users doing "useful" transfers from that node also broadcast their claims.  These claims should match (within some tolerance).  Since downloading from a node is not a free action, these claims are expensive to spoof.
 
+A problem is that this does not incentivize actually making files available for download.
+
 ## Used-bandwidth verification
 **The more data a node transfers, the more cloudcoins a node gets.**
