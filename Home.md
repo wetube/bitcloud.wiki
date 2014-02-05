@@ -1,24 +1,5 @@
-Welcome to the Bitcloud Wiki!
+Bitcloud is a distributed storage database and escrow agent based on Tahoe-LAFS that allows publishers to pay nodes for storing encrypted data and sharing that data with others. The peer-to-peer nature of Bitcloud allows anyone to publish large amounts of data in a way that is free from censorship, high costs, and proprietary software.
 
-We are currently in the early stages of developing a protocol that will change the world forever. We are calling it Bitcloud, this is done to separate it from Wetube, which is the interface. The main, important features are:
+Bitcloud can be the base for decentralized applications that require data storage and bandwidth. Whether you're watching videos from YouTube or listening to music on Soundcloud, you're getting all of your content through one centralized source. That centralized source could decide to delete certain content or be forced to delete controversial content by a local government. The core principles behind decentralized applications built on top of Bitcloud are decentralization, complete autonomy, open source, and the choice of anonymity.
 
-We are generating money from bandwidth sharing as opposed to mining.
-We introduce publishers to make the content of our net of very high quality (anyone can become a publisher).
-We optionally protect the IP and identity of the users and nodes that share delicate content, and use encryption for everghing.
-And we use a blockchain like other decentralized projects, however it is quite different from any others.
-We don't initially own 100% of the coins like in Mastercoin or Next.
-YOU HAVE THE OPPORTUNITY TO WORK WITH US IN THIS VERY EARLY PROCESS AND BECOME PART OF THE TEAM MAKING THE MAIN DECISIONS.
-
-We want to make the process of creating Bitcloud EXTREMELY open, allowing anyone who wants to participate to share his or her opinion.
-
-SPREAD THE WORD We are contacting developers and thinkers only now, as we don't want this project to become mainstream until we have something to really work in and a good bunch of developers. This being said, we are looking to expand the development side of the project. So, please, spread the word between developers, marketers, thinkers, and other similar people who might help. There is no way that this big project can be completed by 1, 2 or 5 people. We must work together.
-
-CONTACT
-
-Contact us at #bitcloud (general talk) and #bitcloud-dev (development talk) at freenode.
-
-The forum: http://talk.bitcloudproject.org/
-
-# Proof of bandwidth
-
-_This section is under construction_
+In addition to providing private storage grids for decentralized applications, there is also a public grid in Bitcloud that can be used by anyone. This grid is completely unmoderated. The Bitcloud protocol will be released to the world under the MIT license.
