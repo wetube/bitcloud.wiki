@@ -1,0 +1,39 @@
+## Introduction: Explaining the Need for Bitcloud
+### The Emergence of Cloud Computing
+One of the most important aspects of the Internet is that it allows people to communicate with each other in a somewhat decentralized manner. One user can connect directly to any other user around the world to share text, videos, audio, photos, and many other forms of media. As the Internet has evolved over time, more people have started to do their [computing in the cloud](https://en.wikipedia.org/wiki/Cloud_computing) rather than on their own computers. Since many computer users now have more than one device, they use the cloud to make sure that they can access all of their content from anywhere in the world. While this definitely improves convenience on the user's end, it also harms overall privacy and security. At the end of the day, the user has to trust the person who owns the server where all of their emails, photos, videos, and everything else is being stored. Although the world of the Internet started out as a network that allowed people to share information from many different parts of the world, it is now entering a phase of centralization through various forms of cloud-based software companies.
+
+### Examples of Centralized Cloud Computing Services
+#### YouTube/Soundcloud
+When videos and audio files were first shared by various users on the Internet, they were done so in a decentralized manner. One user would send a media file directly to a friend or colleague, or they would host the file on their own website to be streamed to anyone who was sent a link. Nowadays, most people share media files by posting them on a centralized hub of servers, usually YouTube or Soundcloud. The main problem with centralizing all of our media in a handful of companies is that they have ultimate control over the files on their websites. They can choose to delete any content when they deem it to be appropriate, or they can be forced to remove content by their local government. Centralized services also tend to take advantage of their place in the marketplace when it comes to creating large profit margins. YouTube brought more competition to the market when it comes to the distribution of ad revenue to artists, but we still have room for improvement.
+
+#### Dropbox/Google Drive
+
+Most people think of Dropbox when they think about personal cloud storage. One of the main problems with storing all of your data with one company, such as Dropbox, is that they are a prime target for surveillance programs run by the NSA and other intelligence agencies around the world. In fact, we already know that the [NSA is hoping to target Dropbox](http://www.policymic.com/articles/47231/prism-the-8-tech-companies-who-gave-your-data-to-the-government-have-this-to-say-about-the-scandal) in the near future. Any centralized personal cloud storage company is also likely to offer less competitive pricing because of a lack of intense competition in the marketplace.
+
+#### Gmail/Whatsapp
+
+Although centralized, cloud-based messaging platforms may be something that is better replaced by Bitmessage or another proof of work based blockchain, the reality is that these centralized servers could also be replaced by Bitcloud. It is not yet known which solution will turn out to be the best option for users when it comes to privacy and security.
+
+#### Ustream/Justin.tv
+
+Centralized streaming services are another cloud platform that are subject to censorship. If the hosting company or local government does not like the content you are live streaming, they can easily shut it down.
+
+#### Proprietary Cloud Services All Have Similar Problems
+
+As you can see, many of the current solutions for cloud-based services have a few common problems. Let's take a look at three of the main issues that we are trying to solve with the Bitcloud protocol:
+
+##### 1. Privacy and Free Software
+
+After the "[Summer of Snowden](https://en.wikipedia.org/wiki/2013_Global_surveillance_disclosure)", many people from around the world are becoming more interested in computing solutions that provide real privacy and security. While proprietary cloud networks will claim that they care about your privacy and do everything in their power to protect it, the reality is that you still have to trust these companies to follow through on their word. With Bitcloud, we can offer a trustless version of privacy and security that is completely open to scrutiny. Personal cloud storage services built on top of Bitcloud can force users to encrypt their files locally before they are uploaded to the Bitcloud network. This means that the nodes will not be able to decrypt the files that they are storing. This kind of encryption is currently not turned on by automatically for proprietary options, such as Dropbox, but we feel that it is something that any cloud service should have turned on by default. This kind of local encryption needs to be turned on by default, much like how HTTPS should be turned on by default for every website. This lowers the number of privacy problems that can pop up due to user error.
+
+It's also important to realize that you cannot achieve true security if you can't also look at the source code of the software or protocol that is handling your data. Bitcloud is going to be [free and open source software](https://en.wikipedia.org/wiki/Free_and_open-source_software), which means you will be able to look closely at the ways in which your privacy is protected. It is possible that proprietary systems could be built on top of Bitcloud, but they will lose out to the kinds of services that decide to also make their services completely free and open source. If you cannot read the source code of the service that is holding your data, then you do not know if it is actually secure.
+
+The unmoderated layer of Bitcloud will also allow for anonymity. Since everything in the unmoderated layer of Bitcloud will be routed through multiple nodes in a way similar to [Tor](http://www.torproject.org/), the node where a user's data is sent will not know the true IP address of the user. The node will not know the identity of the user, and the user will not know the identity of the node.
+
+##### 2. Censorship
+
+The underlying, unmoderated layer of Bitcloud will not be subject to any censorship. While it is true that there will be moderators who provide their own services on top of Bitcloud, a user will have more options when it comes to the type of censorship they want to have on their data. For example, there may be a moderator who sets up a number of video streaming nodes that will accept all content except for child pornography. As long as users don't upload anything related to child pornography, they will have nothing to worry about. There is also the possibility that a moderator could change his or her censorship terms over time as their group of nodes becomes more popular, but then another moderator could pop up as a replacement for the moderator who has decided to change his or her ways.
+
+##### 3. High Costs
+
+One last factor to consider when it comes to decentralizing the cloud services on the web is cost. You may be thinking that services such as YouTube and Gmail are free, but the fact of the matter is that these kinds of services come with a high cost. Google wants to track everything you watch, read, or type while you are using their services, which means it is impossible for them to provide a secure, private, and censorship resistant service. The hidden cost of using services that are paid for with a Google-style advertising model is that Google gets to track all of your activity on YouTube and read all of your emails. By making it rather trivial for someone to create a new cloud service from the comfort of their own home, we can add much needed competition to the cloud service industry. This increased competition is bound to lead towards lower costs.
