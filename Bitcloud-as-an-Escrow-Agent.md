@@ -2,4 +2,4 @@ One of the main functions of the Bitcloud protocol is the ability to act as an e
 
 The Bitcloud Escrow Process
 
-To be continued...
+The payment process starts with a publisher deciding which private node grid is offering the best hosting service for their needs. Using the Bitcloud client for publishers, a publisher will be able to view all of the different private node grids who have different prices and reputations. Let's say that a publisher has found a private node grid willing to host 500GB of their content for 10 mBTC per month. The publisher would send 10 mBTC to the Bitcloud network, which would then be locked up in an escrow contract. The Bitcloud network checks to make sure that the private node grid is doing the agreed work for the publisher. Once the month is over, Bitcloud will release payment to the private node grid, and the note grid will have to decide how to divide the funds up among the storage nodes.
