@@ -1,6 +1,6 @@
 ![Bitcloud Distributed Cloud Storage System](https://github.com/wetube/bitcloud/blob/master/img/structure.png?raw=true)
 
-The Bitcloud distributed cloud storage system involves four different people: storage nodes, gatekeepers, publishers, and users.
+The Bitcloud distributed cloud storage system involves four different participants: storage nodes, gatekeepers, publishers, and users.
 
 I. Storage Nodes
 
