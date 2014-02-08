@@ -1,0 +1,1 @@
+Users are just the people who are requesting specific data from the Bitcloud node pool. For example, it could be someone watching a video on WeTube.
