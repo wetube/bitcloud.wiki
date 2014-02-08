@@ -1,0 +1,1 @@
+Gateways are basically storage nodes with a good reputations. When a user requests a file, parts of the file are collected from many different storage nodes. The gateway then puts those pieces together and checks to make sure that the correct data is being sent to the user. If the gateway notices a problem, it punishes the storage node who sent them the wrong data.
