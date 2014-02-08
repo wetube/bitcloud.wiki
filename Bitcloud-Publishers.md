@@ -1,0 +1,1 @@
+Publishers are the people or decentralized applications who are sending data into the node pool. They pay the storage nodes for storing all of their content. They also have the final say on whether or not the correct data has been sent to the user. Once the publisher confirms that the user has received the correct data, the escrow payment can be released.
