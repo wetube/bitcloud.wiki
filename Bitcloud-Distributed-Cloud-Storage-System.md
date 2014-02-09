@@ -1,4 +1,4 @@
-The Bitcloud distributed cloud storage system is a node pool divided up by different grids of storage nodes. There will be many private storage grids on Bitcloud, and these private grids are able to sell their storage space and bandwidth to anyone who wants to store files on their grid. If a publisher does not wish to pay for storage, they can upload data to the public grid. Here is a breakdown of the Bitcloud distributed cloud storage system:
+The Bitcloud distributed cloud storage system is a node pool divided up by different grids of storage nodes. There will be many private storage grids on Bitcloud, and these private grids are able to sell their storage space and bandwidth to anyone who wants to store files on their grid. If a publisher does not wish to pay for storage, they can upload data to the public grid. There are four main participants in the storage system: storage nodes, gateways, publishers, and users. Here is a breakdown of the Bitcloud distributed cloud storage system:
 
 ![Bitcloud Distributed Cloud Storage System Diagram](http://i.imgur.com/RiB5HJn.jpg)
 
