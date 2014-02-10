@@ -2,7 +2,7 @@ There are four main participants in the [Bitcloud distributed cloud storage syst
   
 These participants interact with each other in the following ways:  
   
-**Users: **Users will usually go through a decentralized application when they want to publish something to Bitcloud. Some users can technically be publishers, but they'll usually get help with a platform such as WeTube when they actually want to upload something to the Bitcloud network.  
-**Publishers: **Publishers will distribute and sign certificates for users of decentralized applications. They also pay private grids for storage and bandwidth through the escrow process.  
-**Gateways: **Gateways are basically the bosses of storage nodes. They reward nodes with pay when they do good, and they punish the storage nodes when they try to cheat. They also distribute and sign certificates for storage nodes. Gateways are also storage nodes.  
-**Storage Nodes: **Storage nodes get paid for storing all the files on the Bitcloud network by publishers. Users connect to them when they are requesting a specific file.  
+**Users:** Users will usually go through a decentralized application when they want to publish something to Bitcloud. Some users can technically be publishers, but they'll usually get help with a platform such as WeTube when they actually want to upload something to the Bitcloud network.  
+**Publishers:** Publishers will distribute and sign certificates for users of decentralized applications. They also pay private grids for storage and bandwidth through the escrow process.  
+**Gateways:** Gateways are basically the bosses of storage nodes. They reward nodes with pay when they do good, and they punish the storage nodes when they try to cheat. They also distribute and sign certificates for storage nodes. Gateways are also storage nodes.  
+**Storage Nodes:** Storage nodes get paid for storing all the files on the Bitcloud network by publishers. Users connect to them when they are requesting a specific file.  
