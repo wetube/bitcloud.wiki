@@ -20,10 +20,12 @@ something like the below:
         </hidden>
 
 
-what I really need is something like that
+what I really need is something like this
+http://www.mediawiki.org/wiki/Extension:ShowHide
+or that
 http://www.mediawiki.org/wiki/Manual:Collapsible_elements
 
-and i wonder how can i implement this is github's wiki.
+and i wonder how can i implement it here in github's wiki.
 
 ***Please comment below if you have any idea***
 
