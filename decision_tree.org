@@ -1,6 +1,6 @@
 I am going to try to built a decision tree here.
  orgmode
-
+:PROPERTIES: ...
 [[http://github.com][GitHub]]
 
 |one|two|three|
@@ -10,7 +10,7 @@ hidden text does see
 
 * Heading ...
 
-:PROPERTIES: ...
+
 
 
 
