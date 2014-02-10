@@ -1,32 +1,4 @@
 I am going to try to built a decision tree here.
- orgmode
-:PROPERTIES: ...
-[[http://github.com][GitHub]]
-
-|one|two|three|
-|four|five|six|
-
-hidden text does see
-
-* Heading ...
-
-
-
-
-
-
-
-
-----
-http://wqeew.hfgjhfg.vc[sdfds]
-----
-
-----
-`
-***
-`
-
-
 
 something like the below:
 
@@ -45,4 +17,13 @@ something like the below:
         <filter>
          A4 the sun is grey: 0 votes
         </filter>
-        </hidden># # # 
+        </hidden>
+
+
+what I really need is something like that
+http://www.mediawiki.org/wiki/Manual:Collapsible_elements
+
+and i wonder how can i implement this is github's wiki.
+
+***Please comment below if you have any idea***
+
