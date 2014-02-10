@@ -1,4 +1,32 @@
 I am going to try to built a decision tree here.
+ orgmode
+
+[[http://github.com][GitHub]]
+
+|one|two|three|
+|four|five|six|
+
+hidden text does see
+
+* Heading ...
+
+:PROPERTIES: ...
+
+
+
+
+
+
+----
+http://wqeew.hfgjhfg.vc[sdfds]
+----
+
+----
+`
+***
+`
+
+
 
 something like the below:
 
@@ -17,4 +45,4 @@ something like the below:
         <filter>
          A4 the sun is grey: 0 votes
         </filter>
-        </hidden>
+        </hidden># # # 
