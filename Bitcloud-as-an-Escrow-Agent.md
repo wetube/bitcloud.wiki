@@ -1,7 +1,0 @@
-One of the main functions of the Bitcloud protocol is the ability to act as an escrow agent between publishers and storage nodes. Bitcoin can take care of the escrow process through [multisig transactions](https://en.bitcoin.it/wiki/Contracts#Example_2:_Escrow_and_dispute_mediation).
-
-Multisig transactions require three participants: the client, the merchant, and the mediator. In Bitcloud, the client is the publisher, the merchant is the private node grid, and the mediator is the Bitcloud network.
-
-The Bitcloud Escrow Process
-
-The payment process starts with a publisher deciding which private node grid is offering the best hosting service for their needs. Using the Bitcloud client for publishers, a publisher will be able to view all of the different private node grids who have different prices and reputations. Let's say a publisher has found a private node grid willing to host 500GB of their content for 10 mBTC per month. The publisher would send 10 mBTC to the private node grid, but the payment would be locked into an escrow contract with Bitcloud acting as a mediator. The Bitcloud network checks to make sure that the private node grid is doing the agreed work for the publisher. Once the month is over, Bitcloud will release payment to the private node grid, and the note grid will have to decide how to divide the funds up among the storage nodes.
